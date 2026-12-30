@@ -7,7 +7,7 @@
 // `zero_tangent`/`move_by` need no such dispatch and are fully covered.
 
 use tensor;
-use std::test;
+use stdlib::test;
 
 fn sample() -> tensor::Tensor<f32, 2, 2> {
     let mut a = tensor::Tensor<f32, 2, 2>::zeros();

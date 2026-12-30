@@ -1,5 +1,5 @@
 use tensor;
-use std::test;
+use stdlib::test;
 
 fn sample_a() -> tensor::Tensor<f32, 2, 2> {
     let a1: f32 = 1.0;

@@ -1,5 +1,5 @@
 use tensor;
-use std::test;
+use stdlib::test;
 
 #[test]
 fn dyn_batch_tensor_dim_reads_the_real_extent_and_the_static_extent() {

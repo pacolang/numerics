@@ -1,5 +1,5 @@
 use tensor;
-use std::test;
+use stdlib::test;
 
 fn sample() -> tensor::Tensor<i64, 2, 3> {
     let mut a = tensor::Tensor<i64, 2, 3>::zeros();

@@ -1,5 +1,5 @@
 use tensor;
-use std::test;
+use stdlib::test;
 
 fn batch(n: i64) -> Result<tensor::Tensor<f32, Dyn, 3>, tensor::ShapeError> {
     tensor::Tensor<f32, Dyn, 3>::zeros_with(tensor::dims1(n))
