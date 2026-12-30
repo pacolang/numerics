@@ -1,5 +1,5 @@
 use tensor;
-use std::test;
+use stdlib::test;
 
 fn scaled(x: float) -> i64 {
     (x * 1048576.0) as i64

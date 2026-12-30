@@ -1,5 +1,5 @@
 use math;
-use std::test;
+use stdlib::test;
 
 fn sample_a() -> math::Matrix<float, 2, 2> {
     let mut a = math::Matrix<float, 2, 2>::zeros();

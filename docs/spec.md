@@ -206,12 +206,12 @@ A growable column of rows of any type `S`.
 - `DataFrame::new() -> Self`.
 - `push(&mut self, row: S)`.
 - `len(&self) -> i64`.
-- `row(&self, i: i64) -> Option<S>` — `None` when `i` is out of range.
+- `row(&self, i: i64) -> Option<&S>` — a borrow of the row, `None` when `i` is out of range.
 
 ## `Schema` and `#[derive(Schema)]`
 
 `#[derivable(derive_schema)] pub trait Schema` lets any struct opt in with
 `#[derive(Schema)]`. For each field `f: T` of the struct, `derive_schema`
 generates a column accessor `S::f(frame: &math::DataFrame<S>) -> Vec<T>`
-that reads that field out of every row, in order — a comptime-generated
+that clones that field out of every row, in order — a comptime-generated
 column projection over a `DataFrame` of that row type.

@@ -1,5 +1,5 @@
 use math;
-use std::test;
+use stdlib::test;
 
 #[derive(Schema)]
 struct LogRow {

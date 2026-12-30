@@ -1,5 +1,5 @@
 use tensor;
-use std::test;
+use stdlib::test;
 
 // Batch is dynamic, features are static — the shape of every real model.
 fn forward(

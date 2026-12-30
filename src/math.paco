@@ -162,7 +162,7 @@ pub struct DataFrame<S> {
         self.rows.len()
     }
 
-    pub fn row(&self, i: i64) -> Option<S> {
+    pub fn row(&self, i: i64) -> Option<&S> {
         self.rows.get(i)
     }
 }
@@ -180,7 +180,7 @@ pub comptime fn derive_schema(t: type) -> Code {
                     let mut out = Vec<#(field.ty)>::new();
                     for i in 0..frame.len() {
                         match frame.row(i) {
-                            Some(row) => out.push(row.#(field.name)),
+                            Some(row) => out.push(row.#(field.name).clone()),
                             None => {}
                         }
                     }
